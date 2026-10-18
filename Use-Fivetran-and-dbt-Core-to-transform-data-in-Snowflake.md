@@ -17,13 +17,13 @@ GitHub Deploy Key is an SSH authentication key stored directly within a single G
 
 ## Create dbt project in GitHub
 
-[nguyenvietb-kms/dbt_project](https://github.com/nguyenvietb-kms/dbt_project)
+[bao2902/dbt_project](https://github.com/bao2902/dbt_project)
 
 <img alt="image" src="https://github.com/user-attachments/assets/89f41158-7565-4967-97bc-794d31a53b68" />
 
 ## Create profile to connect Snowflake
 
-[nguyenvietb-kms/dbt_project](https://github.com/nguyenvietb-kms/dbt_project)
+[bao2902/dbt_project](https://github.com/bao2902/dbt_project)
 
 profiles.yml
 
@@ -44,7 +44,7 @@ Grant Fivetran access to your Git repository
 
 ## Create GitHub Deploy Key
 
-https://github.com/nguyenvietb-kms/dbt_project
+https://github.com/bao2902/dbt_project
 
 Settings > Deploy keys > Add deploy key
 
@@ -55,7 +55,7 @@ Settings > Deploy keys > Add deploy key
 
 Finish Fivetran configuration
 * Now that you’ve granted access to your repository, fill in the fields below to finish your Fivetran configuration.
-* Repository URL: git@github.com:nguyenvietb-kms/dbt_project.git
+* Repository URL: git@github.com:bao2902/dbt_project.git
 * Repository must contain dbt_project.yml file.
 * Connection Method: Connect directly
 * Default Schema Name: dbt_schema
@@ -78,7 +78,7 @@ Transformations > Manage projects > dbt Core > Create job
 
 Schedule dbt Core models
 * Select a model from your connected dbt Core project and create a schedule.
-* dbt project: git@github.com:nguyenvietb-kms/dbt_project.git
+* dbt project: git@github.com:bao2902/dbt_project.git
 * Create job name job_1
 * Enter dbt Command: dbt build
 * Select Schedule type: Integrated
@@ -86,7 +86,7 @@ Schedule dbt Core models
 
 ## Create dbt model
 
-[nguyenvietb-kms/dbt_project](https://github.com/nguyenvietb-kms/dbt_project)
+[bao2902/dbt_project](https://github.com/bao2902/dbt_project)
 
 **models\marts\dimDelivery_DBT_FiveTran.sql**
 
